@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build and typecheck output
+dist/
+*.tsbuildinfo
+
+# Test, coverage, and browser automation output
+coverage/
+playwright-report/
+test-results/
+traces/
+screenshots/
+
+# Local runtime data
+.local/
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local analysis and orchestration artifacts
+.omx/
+graphify-out/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp

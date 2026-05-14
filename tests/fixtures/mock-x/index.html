@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mock X</title>
+  </head>
+  <body>
+    <main id="timeline">
+      <article data-testid="tweet">
+        <div data-testid="User-Name">@alice</div>
+        <div data-testid="tweetText">First visible post about local AI.</div>
+        <time datetime="2026-01-01T00:00:00.000Z"></time>
+        <a href="/alice/status/1">source</a>
+      </article>
+      <article data-testid="tweet">
+        <div data-testid="User-Name">@alice</div>
+        <div data-testid="tweetText">Second visible post about RAG.</div>
+        <time datetime="2026-01-02T00:00:00.000Z"></time>
+        <a href="/alice/status/2">source</a>
+      </article>
+      <article data-testid="tweet" hidden>
+        <div data-testid="tweetText">Hidden post must not be ingested.</div>
+      </article>
+    </main>
+    <section id="dm">
+      <div data-testid="thread-recipient">@alice</div>
+      <div data-testid="message" data-author="alice" data-message-id="in-1" data-time="2026-01-01T00:01:00.000Z">hello, can you help?</div>
+      <div data-testid="message" data-author="me" data-message-id="out-1" data-time="2026-01-01T00:02:00.000Z">yes</div>
+      <textarea data-testid="dmComposerTextInput"></textarea>
+      <button data-testid="dmComposerSendButton">Send</button>
+    </section>
+  </body>
+</html>
